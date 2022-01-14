@@ -11,7 +11,7 @@
     ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure2.PNG)
 
 ## FRFS 특징    
-* 재해의 발생 가능성을 예측하기 위해 12시간 생성되는 기상청의 LENS(Limited area ENsemble prediction System; 국지확률예측시스템)의 강수자료 이용
+* 재해의 발생 가능성을 예측하기 위해 12시간 간격으로 생성되는 기상청의 LENS(Limited area ENsemble prediction System; 국지확률예측시스템)의 강수자료 이용
 * 호우위험 매트릭스와 홍수위험 매트릭스를 동시에 사용하여 발령 수준를 결정
 * 호우위험 매트릭스(Heavy Rainfall Risk Matrix) 개발
   - 228개 지자체별(제주도 1개 기준) 호우에 대한 위기경보단계기준(impact level) 설정
