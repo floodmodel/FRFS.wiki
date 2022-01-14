@@ -6,5 +6,6 @@
   - 현행 기상청 호우예보(특보)는 전국에 대해 동일한 기준으로 발령되고 있다.
     * 지속시간 3시간 기준으로 60mm, 90mm 가 예상될 때 호우 주의보와 경보를 발령
     * 지속시간 12시간 기준으로 110mm, 180mm 가 예상될 때 호우 주의보와 경보를 발령 
+![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure1.PNG)
      
 
