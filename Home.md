@@ -7,9 +7,9 @@
 
     ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure1.PNG)
 
-* FRFS는 영국의 홍수예보에서도 사용되고 있는 RISK분석 방법중의 하나인 **RISK Matrix**를 이용한 방법론을 사용하고 있다.
-  - Risk Matrix에서 사용되는 Risk의 정의는 "Risk = Probabilty X Consequence" 이다.
-  - 여기서, Consequence는 피해결과(피해현상)를 의미하며, Probabiliy는 이 피해 현상의 발생 확률을 의미한다.
+* FRFS는 영국의 홍수예보에서도 사용되고 있는 RISK분석 방법 중의 하나 인 **RISK Matrix**를 이용한 방법론을 사용하고 있다.
+  - Risk Matrix에서 사용되는 Risk의 정의는 "Risk = Probability X Consequence" 로 표현된다.
+  - Consequence는 피해 결과(피해 현상)를 의미하며, Probability는 이 피해 현상의 발생 확률을 의미한다.
 
     ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure2.PNG)
 
