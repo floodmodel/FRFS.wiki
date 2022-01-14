@@ -8,7 +8,12 @@
 
 * FRFS는 영국의 홍수예보에서도 사용되고 있는 RISK분석 방법중의 하나인 **RISK Matrix**를 이용한 방법론을 사용하고 있다. 
 
-    ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure2.PNG)    
+    ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure2.PNG)
 
+## FRFS 특징    
+* 재해의 발생 가능성을 예측하기 위해 12시간 생성되는 기상청의 LENS(Limited area ENsemble prediction System; 국지확률예측시스템)의 강수자료 이용
+
+
+  
 
 
