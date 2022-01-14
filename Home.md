@@ -1,1 +1,2 @@
-Welcome to the FRFS wiki!
+## FRFS  소개
+* FRFS(Flood Risk Forcast System, 행정구역 홍수위험전망시스템)은 "골든타임 확보를 위한 유역 시공간 상세홍수예보기술 개발(환경부, 17.04-22.06)"을 통해 개발중이다.
