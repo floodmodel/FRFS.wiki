@@ -1,7 +1,22 @@
 ## 메인화면
 
-![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure5.PNG) ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure5.PNG)
+![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure5.PNG)
 
-* 메인화면은 
-1. 김경탁
-2. 문선
+* 메인화면은 지도창, 날짜선정, 주메뉴선정, 발령일자, 발령상황표 등으로 구성된다.
+* 현 화면은 KST기준으로 2016년 10월 5일 오전 (04:00)에 발령된 상황을 나타낸다.
+ 
+1. 발령일 선택 : 날짜 선택 창 popup - 2016, 2017, 2019, 2020년  여름철 분석 가능 (검은색/회색 : 자료 유/무 의미)
+2. 보조메뉴 : 보조 기능에 대한 메뉴
+3. 현재 선택된 발령 시점
+4. 예보 시점 변경 키 : 오전, 오후로 한 단계씩 변경
+5. 예보 상황표 Header : 화살표 Clikc은 sort 기능, 행정구역명, 날짜별 예보 단계 표출
+6. 예보 단계 표시 의미 : "관심(유출)"은 포항시내 하천지점에서의 유출량이 관심단계, "관심"은 포항시내 강우량이 관심단계  
+7. 지도창 : 예보 시점이후 3일간의 일별 최대 위기경보단계 표출
+
+
+ 
+
+
+
+   
+  
