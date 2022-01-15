@@ -106,6 +106,15 @@
 ## 보조기능
 
 ### 알람종합화면
+* 메인화면에서 ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_9.PNG) 선택 후 알람종합화면 ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_8.PNG) 클릭
+
+![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_10.PNG)
+
+1. 메인화면에 표출된 종합알람 화면 (호우위험 매트릭스+ 홍수위험 매트릭스에서 계산된 최대 위기경보단계 표출)
+2. 호우위험 매트릭스에서 선정된 최대 위기경보단계 표출
+3. 지자체별로 포함된 예보 지점 각각의 홍수위험 매트릭스에서 계산된 최대 위기 경보단계 표출
+4. 마우스로 알람종합화면의 줌인/아웃, 위치 이동 등 가능 (전체 화면 연동)
+
 
  
 
