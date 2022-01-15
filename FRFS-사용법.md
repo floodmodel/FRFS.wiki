@@ -106,7 +106,7 @@
 ## 보조기능
 
 ### 알람종합화면
-* 메인화면에서 ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_9.PNG) 선택 후 알람종합화면 ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_8.PNG) 클릭
+* 메인화면에서 ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_9.PNG) 선택 후 알람종합 ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_8.PNG) 클릭
 
 ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_10.PNG)
 
@@ -118,7 +118,7 @@
 
 
 ### 강우기준
-* 메인화면에서 ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_9.PNG) 선택 후 알람종합화면 ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_12.PNG) 클릭
+* 메인화면에서 ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_9.PNG) 선택 후 강우기준 ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_12.PNG) 클릭
 
 ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_11.PNG)
 
@@ -126,7 +126,7 @@
 
 
 ### 홍수기준
-* 메인화면에서 ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_9.PNG) 선택 후 알람종합화면 ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_14.PNG) 클릭
+* 메인화면에서 ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_9.PNG) 선택 후 홍수기준 ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_14.PNG) 클릭
 
 ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_13.PNG)
 
