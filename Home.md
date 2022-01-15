@@ -42,7 +42,7 @@
 * 전국 500m X 500m 격자로 구성된 분포형 강우-유출(GRM; Grid based Rainfall-runoff Model) 시스템 구축 
 * 과거 자료를 활용한 [**연구 목적의 시범 시스템**](http://52.231.26.16:8080/golden1a/index_v2020.html?lensfile_kst=2016-10-02%2021:00:00.000)
 * 환경부 한강홍수통제소의 실시간 시스템을 전환 예정    
-* 발령 시간
+* 예보 발령 시간
   - 기상청 LENS 구동 시작시간(00UTC, 12UTC), 자료 생성 시간, 기상청에서 자료 제공 준비 시간 및 전송 시간, 홍수통제소에서의 GRM 구동 등 모형 적용 시간 등을 고려하여 한국시간(KST)으로 오전 4시, 오후 4시 2회 발령  
 
     ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure4.PNG)  
