@@ -35,7 +35,13 @@
 
 ## 지자체별 세부 예보화면
 
-![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_1.PNG)
+![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6.PNG)
+
+1. 선택된 지자체 명
+2. 메인화면의 위기경보단계 (강우부분, 유출부분중 큰 값으로 표출)
+3. 지자체별 호우위험 메트릭스에 의해 결정된 위기경보단계
+4. 지자체내 예보지점의 홍수위험 메트릭스(울주군 2개 지점)에 의해 결정된 위기경보단계
+
 
  
 
