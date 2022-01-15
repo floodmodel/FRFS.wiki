@@ -66,6 +66,36 @@
 * 호우위험 매트릭스에 의해 선택된 일자별 대표 위기경보단계(최대 값을 표출)
 
 
+![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_4.PNG)
+
+* 선택된 지자체 홍수량 예보지점 수와 앙상블 강우-유출모델링 결과 표출
+1. 지점 Code 및 위치 설명
+2. 지점별 홍수위험 매트릭스의 영향수준(impact level)로 사용되는 위기경보단계
+3. 예측 앙상블 Hydrograph - 마우스 위치하면 멤버, 유량, 시점 정보가 팝업됨
+4. "변화비교" : 해당 지점의 예측 앙상블 Hydrogroph의 변화 확인 가능
+
+![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_5.PNG)
+
+1. 예보 지점 및 시점
+    - "변화비교" 를 클릭하면 팝업되는 화면
+    - 아래부터 12시간 간격으로 이전에 예보된 상황을 3개 Hydrograph를 함께 표출
+    - 이전 12시간 간격으로 예보된 앙상블 Hydrograph의 변화를 보고 다가올 위기에 대비
+    - 예보 시점이 현 시점과 접근할 수록 Hydrograph(첨두 값, 발생시간 등)형태가 유사해 지는 경향을 보임
+    - 위기 발생 시점 및 해제 시점을 추정 가능
+
+
+![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_6.PNG)
+
+* 해당일자의 부산광역시 강서구 분석 결과 화면
+1. 앙상블 Hydrograph 각각의 해당 일자의 최고 위기경보단계
+    - 이들을 아래에 표시한 홍수유출 매트릭스에 확률 값으로 이용 
+
+
+
+
+
+
+
 
 
 
