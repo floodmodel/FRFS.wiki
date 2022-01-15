@@ -1,6 +1,6 @@
 ## 메인화면
 
-![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure5.PNG)
+![]
 
 * 메인화면은 지도창, 날짜선정, 주메뉴선정, 발령일자, 발령상황표 등으로 구성된다.
 * 현 화면은 KST기준으로 2016년 10월 5일 오전 (04:00)에 발령된 상황을 나타낸다.
