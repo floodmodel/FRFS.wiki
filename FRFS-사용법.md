@@ -35,7 +35,7 @@
 
 ## 지자체별 세부 예보화면
 
-![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure5_2.PNG)
+![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_1.PNG)
 
  
 
