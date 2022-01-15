@@ -32,6 +32,11 @@
     - 흰색은 홍수량에 의해 예보된 위기경보단계 없음을 의미
 2. CTRL+ 4 화상표 클릭 : 지도창 지자체 범위가 고정된 상태에서 예보 날짜 변경, 해당 지자체별 예보 변동 상황 파악 가능 
 
+
+## 지자체별 세부 예보화면
+
+![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure5_2.PNG)
+
  
 
 
