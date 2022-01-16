@@ -53,7 +53,7 @@
 
 ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure6_2.PNG)
 
-1. LENS 자료 원 시점(예: 21시 KST)
+1. LENS 자료 원 시점(00, 12UTC --> 09, 21KST)
 2. 예측 시점
 3. LENS 12개 멤버로 계산된 예측 누가 강우량(mm/3hr)이 설정된 IMPACT LEVEL에 포함되는 확률 값
 4. 계산된 확률 값에 매칭되는 호우위험 매트릭스 CELL No.
