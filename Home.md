@@ -12,7 +12,7 @@
   - FRFS는 RISK Analysis 방법중의 하나인 **RISK Matrix**를 이용한 위험의 발생 가능성에 대한 예측 방법론을 사용하고 있다.
   - Risk Matrix에서 사용되는 Risk의 정의는 "Risk = Probability X Consequence" 로 표현된다.
   - Consequence는 피해 결과(피해 현상)를 의미하며, Probability는 이 피해 현상을 유발하는 Hazard 즉, Disaster의 발생 가능성(확률)을 의미한다.
-  - Hazard 강도와 매칭된 피해 현상(Consequence)자료의 수집이 어려워 정성적 위험도분석방법으로 분류된다.
+  - Risk Matrix 접근법은 Hazard 강도와 매칭된 피해 현상(Consequence)자료의 수집이 까다로워 정성적 위험도분석방법으로 분류된다.
   - 그러나 지역별 위험도(RISK) 수준을 예보 기준에 반영할 수 있는 장점이 있다.
   - 또한 불확실성을 내포하고 있는 수치 예보의 단점을 보완할 수 있는 앙상블 예보를 통해 찾을 수 있는 확률(발생 가능성)을 이용하여 긴 LEAD TIME이 확보 가능한 72시간 예보에 효율적으로 활용할 수 있는 방법론이다.
 
