@@ -46,7 +46,7 @@
   - [**지자체별 세보 예보**](https://github.com/floodmodel/FRFS/wiki/FRFS-%EC%82%AC%EC%9A%A9%EB%B2%95#%EC%A7%80%EC%9E%90%EC%B2%B4%EB%B3%84-%EC%84%B8%EB%B6%80-%EC%98%88%EB%B3%B4%ED%99%94%EB%A9%B4) 화면에서 상세한 분석 내용 및 결과 확인 가능
 
 
-## 현재 FRFS 구축 정보
+## FRFS 구축 정보(2022년 현재)
 * LENS 강우자료 : 2016년, 2017년, 2019년, 2020년 여름철 기간 동안의 자료
 * 전국 500m X 500m 격자로 구성된 분포형 강우-유출(GRM; Grid based Rainfall-runoff Model) 시스템 구축 
 * 과거 자료를 활용한 [**연구 목적의 시범 시스템**](http://210.92.123.198:8080/golden1a/index_v2020.html?lensfile_kst=2016-10-03%2009:00:00.000)
