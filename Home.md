@@ -71,7 +71,23 @@
 * 예보 발령 시간
   - 기상청 LENS 구동 시작시간(00UTC, 12UTC), 자료 생성 시간, 기상청에서 자료 제공 준비 시간 및 전송 시간, 홍수통제소에서의 GRM 구동 등 모형 적용 시간 등을 고려하여 한국시간(KST)으로 오전 4시, 오후 4시 2회 발령  
 
-    ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure4.PNG)  
+    ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure4.PNG) 
+
+* FRFS의 장점
+   1) 지역별 실제 피해현상 자료를 반영한 Impact Level의 등급화
+   2) 기존 홍수예보에서 불확실성때문에 사용하지 모사던 수치예보 자료의 활용 가능성 확인
+       - 앙상블 수치예보자료(LENS)를 RISK Matrix에서 등급화(Classification)된 발생 가능성 판단 도구로 활용
+   3) 3일 이전 예보 가능(최소 60시간 Lead Time의 확보)
+       - 12시간 간격으로 지자체별 위험 발생 가능 시간, 강도 등의 변화를 모니터링하여 재난에 대비 가능
+   4) 호우위험/ 홍수위험을 결합한 위험전망 정보 제공
+
+* 향후 과제
+   - 재난 피해조사의 고도화를 통한 위험 기준의 Update 필요
+        - 현행 공공시설물 복구/보상 위주의 피해 조사에서 사유 시설을 포함한 실제 피해액/피해현상 조사 필요
+   - 피해현상표의 주기적인 Update 필요
+   - Data Assimilation 기법를 활용한 고도화 필요 등
+       
+ 
 
 
 ## 감사의 글
