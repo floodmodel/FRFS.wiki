@@ -74,7 +74,7 @@
     ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure4.PNG) 
 
 * FRFS의 장점
-   1) 지역별 실제 피해현상 자료를 반영한 Impact Level의 등급화하였다.
+   1) 지역별 실제 피해현상 자료를 반영한 Impact Level을 등급화, 차별화 하였다.
    2) 기존 홍수예보 실무에서 불확실성때문에 사용하지 못하던 수치예보 자료의 활용 가능성을 확인하였다.
        - 앙상블 수치예보자료(LENS)를 RISK Matrix에서 등급화(Classification)된 발생 가능성 판단 도구로 활용
    3) 3일 이전 예보가 가능(최소 60시간 Lead Time의 확보)하다.
