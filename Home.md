@@ -54,7 +54,7 @@
     - [**Example**](https://check-for-flooding.service.gov.uk/target-area/031WAF116)
     - [**Map**](https://check-for-flooding.service.gov.uk/target-area/031WAF116?v=map&lyr=mv,ts,tw,ta&fid=flood.031WAF116&ext=-2.878821,52.022458,-2.522132,52.239826)
 
-* Check the long tern flood risk
+* Check the long term flood risk
     - [**Check the long term flood risk for an area in England**](https://www.gov.uk/check-long-term-flood-risk)
     - [**Check the long term flood risk for an area in Scotland**](https://map.sepa.org.uk/floodmaps)
     - [**Check the long term flood risk for an area in Wales**](https://naturalresources.wales/flooding/check-your-flood-risk-by-postcode/?lang=en)
