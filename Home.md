@@ -49,6 +49,10 @@
 ## 국내외 사례
 * RISK Matrix를 이용한 홍수 예보에 대한 국내외 대표 적용 사례 비교 
 ### 1) 영국 5일 홍수예보
+* [**Check the long term flood risk for an area in England**](https://www.gov.uk/check-long-term-flood-risk)
+* [**Check the long term flood risk for an area in Scotland**](https://map.sepa.org.uk/floodmaps)
+* [**Check the long term flood risk for an area in Wales**](https://naturalresources.wales/flooding/check-your-flood-risk-by-postcode/?lang=en)
+* [**Check the long term flood risk for an area in Northern Ireland**](https://www.nidirect.gov.uk/articles/check-risk-flooding-your-area)
 ### 2) 기상청 영향예보
 ### 3) 차이점
   - 지역별, Event별 실제 피해현상자료를 반영한 Impact Level의 등급화
