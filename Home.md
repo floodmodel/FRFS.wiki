@@ -50,7 +50,8 @@
 * RISK Matrix를 이용한 홍수 예보에 대한 국내외 대표 적용 사례 비교 
 ### 1) 영국 5일 홍수예보
 * Check for flooding
-    - [**Check for flooding in England**](https://check-for-flooding.service.gov.uk/?v=map) 
+    - [**Check for flooding in England**](https://check-for-flooding.service.gov.uk/)
+    - [**Check for flooding in Wales**](https://check-for-flooding.service.gov.uk/location?location=+Wales)  
     - [**Example**](https://check-for-flooding.service.gov.uk/target-area/031WAF116)
     - [**Map**](https://check-for-flooding.service.gov.uk/target-area/031WAF116?v=map&lyr=mv,ts,tw,ta&fid=flood.031WAF116&ext=-2.878821,52.022458,-2.522132,52.239826)
 
