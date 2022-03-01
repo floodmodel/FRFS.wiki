@@ -54,7 +54,7 @@
     - [**Check for flooding in Scotland**](https://check-for-flooding.service.gov.uk/location?location=scotland)
     - [**Check for flooding in Wales**](https://check-for-flooding.service.gov.uk/location?location=+Wales)  
     - [**Example**](https://check-for-flooding.service.gov.uk/target-area/031WAF116)
-    - [**Map**](https://check-for-flooding.service.gov.uk/target-area/031WAF116?v=map&lyr=mv,ts,tw,ta&fid=flood.031WAF116&ext=-2.878821,52.022458,-2.522132,52.239826)
+    - [**Example of flood Alert(Flood warning, Severe flood warning) Map**](https://check-for-flooding.service.gov.uk/target-area/031WAF116?v=map&lyr=mv,ts,tw,ta&fid=flood.031WAF116&ext=-2.878821,52.022458,-2.522132,52.239826)
     ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure7.PNG)
 
 * Check the long term flood risk
@@ -62,7 +62,7 @@
     - [**Check the long term flood risk for an area in Scotland**](https://map.sepa.org.uk/floodmaps)
     - [**Check the long term flood risk for an area in Wales**](https://naturalresources.wales/flooding/check-your-flood-risk-by-postcode/?lang=en)
     - [**Check the long term flood risk for an area in Northern Ireland**](https://www.nidirect.gov.uk/articles/check-risk-flooding-your-area)
-    - [**Example flood risk map**](https://check-long-term-flood-risk.service.gov.uk/map?easting=360948.42&northing=387764.37&map=RiversOrSea)  
+    - [**Example of flood risk map**](https://check-long-term-flood-risk.service.gov.uk/map?easting=360948.42&northing=387764.37&map=RiversOrSea)  
 ### 2) 기상청 영향예보
 * [**기상청 날씨누리 - 영향예보**](https://www.weather.go.kr/w/weather/warning/impact.do)
 * 호우 영향예보는 "자연재해 대응 영향예보 생산기술 개발(2018-2022)"을 통해 개발 중이다.[**[Link - Page 10 참조]**](https://github.com/floodmodel/FRFS/blob/main/Reference/KISTEP%EA%B8%B0%EC%88%A0%EB%8F%99%ED%96%A5%EB%B8%8C%EB%A6%AC%ED%94%84_%EA%B8%B0%EC%83%81%EC%9E%AC%ED%95%B4%EC%98%81%ED%96%A5%EC%98%88%EB%B3%B4(2019).pdf)
