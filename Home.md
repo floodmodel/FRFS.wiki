@@ -53,6 +53,7 @@
 * [**Check the long term flood risk for an area in Scotland**](https://map.sepa.org.uk/floodmaps)
 * [**Check the long term flood risk for an area in Wales**](https://naturalresources.wales/flooding/check-your-flood-risk-by-postcode/?lang=en)
 * [**Check the long term flood risk for an area in Northern Ireland**](https://www.nidirect.gov.uk/articles/check-risk-flooding-your-area)
+* [**Example**](https://check-long-term-flood-risk.service.gov.uk/map?easting=360948.42&northing=387764.37&map=RiversOrSea)  
 ### 2) 기상청 영향예보
 ### 3) 차이점
   - 지역별, Event별 실제 피해현상자료를 반영한 Impact Level의 등급화
