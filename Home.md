@@ -55,6 +55,7 @@
     - [**Check for flooding in Wales**](https://check-for-flooding.service.gov.uk/location?location=+Wales)  
     - [**Example**](https://check-for-flooding.service.gov.uk/target-area/031WAF116)
     - [**Map**](https://check-for-flooding.service.gov.uk/target-area/031WAF116?v=map&lyr=mv,ts,tw,ta&fid=flood.031WAF116&ext=-2.878821,52.022458,-2.522132,52.239826)
+    ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure7.PNG)
 
 * Check the long term flood risk
     - [**Check the long term flood risk for an area in England**](https://www.gov.uk/check-long-term-flood-risk)
