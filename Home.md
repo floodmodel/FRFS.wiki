@@ -62,7 +62,7 @@
     - [**Example flood risk map**](https://check-long-term-flood-risk.service.gov.uk/map?easting=360948.42&northing=387764.37&map=RiversOrSea)  
 ### 2) 기상청 영향예보
 * [**기상청 날씨누리 - 영향예보**](https://www.weather.go.kr/w/weather/warning/impact.do)
-* 호우 영향예보는 시범 운영중이다.
+* 호우 영향예보는 "자연재해 대응 영향예보 생산기술 개발(2018-2022)"을 통해 개발 중이다.[**[Link - Page 10 참조]**](https://github.com/floodmodel/FRFS/blob/main/Reference/KISTEP%EA%B8%B0%EC%88%A0%EB%8F%99%ED%96%A5%EB%B8%8C%EB%A6%AC%ED%94%84_%EA%B8%B0%EC%83%81%EC%9E%AC%ED%95%B4%EC%98%81%ED%96%A5%EC%98%88%EB%B3%B4(2019).pdf)
 
 ### 3) 차이점
   - 지역별, Event별 실제 피해현상자료를 반영한 Impact Level의 등급화
