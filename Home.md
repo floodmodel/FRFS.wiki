@@ -40,9 +40,9 @@
 * 호우 영향예보는 "자연재해 대응 영향예보 생산기술 개발(2018-2022)"을 통해 개발 중이다.
 * 참조자료 : [**기상재해영향예보(2019)**](https://github.com/floodmodel/FRFS/blob/main/Reference/KISTEP%EA%B8%B0%EC%88%A0%EB%8F%99%ED%96%A5%EB%B8%8C%EB%A6%AC%ED%94%84_%EA%B8%B0%EC%83%81%EC%9E%AC%ED%95%B4%EC%98%81%ED%96%A5%EC%98%88%EB%B3%B4(2019).pdf), [**영향예보의 현황 및 응용(2016)**](https://github.com/floodmodel/FRFS/blob/main/Reference/%EA%B8%B0%EC%83%81%EA%B8%B0%EC%88%A0%EC%A0%95%EC%B1%85_V9N1(23%ED%98%B8)_%EC%98%81%ED%96%A5%EC%98%88%EB%B3%B4%EC%9D%98%ED%98%84%ED%99%A9%EB%B0%8F%EC%9D%91%EC%9A%A9_2016.pdf), [**영향예보 서비스 확대(2017)**](https://github.com/floodmodel/FRFS/blob/main/Reference/%EA%B8%B0%EC%83%81%EA%B8%B0%EC%88%A0%EC%A0%95%EC%B1%85_201706_%EC%98%81%ED%96%A5%EC%97%90%EB%B3%B4%EC%84%9C%EB%B9%84%EC%8A%A4%ED%99%95%EB%8C%80.pdf) 
 
-### 3) FRFS의 차이점
-  - 지역별, Event별 실제 피해현상자료를 반영한 Impact Level의 등급화
-  - Multi-Triger 사용
+### 3) FRFS의 주요 차이점
+  - FRFS에서는 지역별, Event별 실제 피해현상자료를 반영하여 Impact Level을 등급화, 차별화 하였다.
+  - FRMS에서는 Multi-Triger 사용하고 있다.
       - 홍수 발생의 근본 Source 는 강우로 볼 수 있다.
       - 그러나 시간과 공간을 동시에 고려할 경우 짧은 지속기간에 대해서는 호우가 피해 발생의 격발(Triger)역할을 하지만, 긴 지속기간에 대해서는 하도의 유출량도 홍수 피해 발생의 격발(Triger)역할을 하게 되므로 이를 시공간적으로 동시에 고려하여야 한다.
       - FCFS에서는 호우위험 매트릭스와 홍수위험 매트릭스를 개발하여 동시에 전망정보 생성에 적용하고 있다.
