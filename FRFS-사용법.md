@@ -1,5 +1,5 @@
  
-> [**행정구역 홍수위험전망시스템**](http://210.92.123.198:8080/golden1a/index_v2020.html?lensfile_kst=2016-10-03%2009:00:00.000)
+> [**행정구역 홍수위험전망시스템 (FRFS : Flood Risk Forecasting System)**](http://210.92.123.198:8080/golden1a/index_v2020.html?lensfile_kst=2016-10-03%2009:00:00.000)
 
 ## 메인화면
 
