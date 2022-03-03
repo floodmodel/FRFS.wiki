@@ -28,7 +28,7 @@
     - [**Example of flood alert**](https://check-for-flooding.service.gov.uk/target-area/031WAF116)
     - [**Example of flood alert(Flood warning, Severe flood warning) Map**](https://check-for-flooding.service.gov.uk/target-area/031WAF116?v=map&lyr=mv,ts,tw,ta&fid=flood.031WAF116&ext=-2.878821,52.022458,-2.522132,52.239826)
     ![](https://github.com/floodmodel/FRFS/blob/main/image/FRFS_figure7_1.PNG)
-* Check the long term flood risk (홍수위험지도)
+* Check the long term flood risk (홍수위험지도 등)
     - [**Check the long term flood risk for an area in England**](https://www.gov.uk/check-long-term-flood-risk)
     - [**Check the long term flood risk for an area in Scotland**](https://map.sepa.org.uk/floodmaps)
     - [**Check the long term flood risk for an area in Wales**](https://naturalresources.wales/flooding/check-your-flood-risk-by-postcode/?lang=en)
